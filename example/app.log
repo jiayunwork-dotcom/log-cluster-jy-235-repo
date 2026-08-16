@@ -1,0 +1,17 @@
+2026-08-16 10:01:22 GET /api/v1/user id=42 status=200
+2026-08-16 10:01:23 GET /api/v1/user id=7 status=500
+2026-08-16 10:01:24 GET /api/v1/user id=7 status=200
+2026-08-16 10:01:25 GET /api/v1/user id=88 status=200
+2026-08-16 10:01:26 connection from 10.0.0.1 established
+2026-08-16 10:01:27 connection from 10.0.0.9 established
+2026-08-16 10:01:28 connection from 10.0.0.12 established
+2026-08-16 10:01:29 cache miss key=session:9f3a
+2026-08-16 10:01:30 cache miss key=session:1b7c
+2026-08-16 10:01:31 cache hit key=session:9f3a
+2026-08-16 10:01:32 user abc123 logged in
+2026-08-16 10:01:33 user xyz789 logged in
+2026-08-16 10:01:34 request 0x1f3a completed in 12ms
+2026-08-16 10:01:35 request 0x2b9c completed in 9ms
+2026-08-16 10:01:36 PANIC: nil pointer dereference at 0x0
+2026-08-16 10:01:37 disk write failed errno=5
+2026-08-16 10:01:38 disk write failed errno=5
